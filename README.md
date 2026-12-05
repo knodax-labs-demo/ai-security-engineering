@@ -1,4 +1,4 @@
-# ai-security-en# AI Security Engineering
+# AI Security Engineering
 
 Companion code for **AI Security Engineering: How to Protect Company Data and Control What AI Agents Can Do** by **SK Singh**, published by **KnoDAX**.
 
