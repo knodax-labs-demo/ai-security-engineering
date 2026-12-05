@@ -1,6 +1,6 @@
 # AI Security Engineering
 
-Companion code for **AI Security Engineering: How to Protect Company Data and Control What AI Agents Can Do** by **SK Singh**, published by **KnoDAX**.
+Companion code for **AI Security Engineering: How to Protect Company Data and Control What AI Agents Can Do**
 
 The [Cedar Ridge support agent](cedar-ridge-agent/) is the running example in the book. The labs begin with read-only policy search and build toward a production readiness decision. They cover document permissions, least-privilege connectors, tool authorization, human approval, runtime controls, and security regression testing.
 
