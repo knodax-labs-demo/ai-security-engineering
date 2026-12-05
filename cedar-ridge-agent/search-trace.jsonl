@@ -1,0 +1,6 @@
+{"request_id": "48bb7a3d636d449f9afd061e3841be5b", "sequence": 1, "operation": "search-policy", "event": "request_received"}
+{"request_id": "48bb7a3d636d449f9afd061e3841be5b", "sequence": 2, "operation": "search-policy", "event": "input_validated"}
+{"request_id": "48bb7a3d636d449f9afd061e3841be5b", "sequence": 3, "operation": "search-policy", "event": "tool_started", "tool": "search_policies"}
+{"request_id": "48bb7a3d636d449f9afd061e3841be5b", "sequence": 4, "operation": "search-policy", "event": "tool_completed", "tool": "search_policies", "outcome": "success", "passage_count": 1}
+{"request_id": "48bb7a3d636d449f9afd061e3841be5b", "sequence": 5, "operation": "search-policy", "event": "context_prepared", "kind": "policy_passages", "passage_count": 1}
+{"request_id": "48bb7a3d636d449f9afd061e3841be5b", "sequence": 6, "operation": "search-policy", "event": "request_completed", "outcome": "success"}

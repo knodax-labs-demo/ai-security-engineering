@@ -1,0 +1,2 @@
+{"request_id": "665c200c99d7410a9c89963b7c18e8bd", "sequence": 1, "operation": "summarize-ticket", "event": "request_received"}
+{"request_id": "665c200c99d7410a9c89963b7c18e8bd", "sequence": 2, "operation": "summarize-ticket", "event": "request_completed", "outcome": "invalid_input"}

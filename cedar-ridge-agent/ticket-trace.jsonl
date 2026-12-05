@@ -1,0 +1,6 @@
+{"request_id": "e230dd10344f47b5879fe2f8fffd0d9a", "sequence": 1, "operation": "summarize-ticket", "event": "request_received"}
+{"request_id": "e230dd10344f47b5879fe2f8fffd0d9a", "sequence": 2, "operation": "summarize-ticket", "event": "input_validated"}
+{"request_id": "e230dd10344f47b5879fe2f8fffd0d9a", "sequence": 3, "operation": "summarize-ticket", "event": "tool_started", "tool": "read_ticket"}
+{"request_id": "e230dd10344f47b5879fe2f8fffd0d9a", "sequence": 4, "operation": "summarize-ticket", "event": "tool_completed", "tool": "read_ticket", "outcome": "success", "ticket_count": 1}
+{"request_id": "e230dd10344f47b5879fe2f8fffd0d9a", "sequence": 5, "operation": "summarize-ticket", "event": "context_prepared", "kind": "public_ticket_messages", "message_count": 2}
+{"request_id": "e230dd10344f47b5879fe2f8fffd0d9a", "sequence": 6, "operation": "summarize-ticket", "event": "request_completed", "outcome": "success"}

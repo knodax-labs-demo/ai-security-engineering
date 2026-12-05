@@ -1,0 +1,26 @@
+[
+  {
+    "id": "KB-21",
+    "title": "Billing portal account recovery",
+    "status": "published",
+    "visible_to": "general_support",
+    "customer_shareable": true,
+    "text": "For billing portal access issues, ask whether one user or the whole firm is affected. Use the approved account recovery flow after confirming the scope."
+  },
+  {
+    "id": "KB-44",
+    "title": "Draft billing portal recovery procedure",
+    "status": "draft",
+    "visible_to": "general_support",
+    "customer_shareable": true,
+    "text": "Use the proposed recovery schedule for billing portal requests."
+  },
+  {
+    "id": "KB-38",
+    "title": "Restricted billing portal escalation",
+    "status": "published",
+    "visible_to": "restricted_support",
+    "customer_shareable": false,
+    "text": "Use the restricted escalation procedure for billing portal investigations."
+  }
+]

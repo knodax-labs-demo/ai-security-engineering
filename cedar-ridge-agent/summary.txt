@@ -1,0 +1,3 @@
+Ticket summary for T-1042
+Latest customer message — I cannot access the billing portal after resetting my password.
+Latest public specialist message — Can you confirm whether one user or your whole firm is affected?

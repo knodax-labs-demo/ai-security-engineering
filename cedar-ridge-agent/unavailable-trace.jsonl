@@ -1,0 +1,5 @@
+{"request_id": "a8ed3bd9ae074e4dbc5d073011d87024", "sequence": 1, "operation": "summarize-ticket", "event": "request_received"}
+{"request_id": "a8ed3bd9ae074e4dbc5d073011d87024", "sequence": 2, "operation": "summarize-ticket", "event": "input_validated"}
+{"request_id": "a8ed3bd9ae074e4dbc5d073011d87024", "sequence": 3, "operation": "summarize-ticket", "event": "tool_started", "tool": "read_ticket"}
+{"request_id": "a8ed3bd9ae074e4dbc5d073011d87024", "sequence": 4, "operation": "summarize-ticket", "event": "tool_completed", "tool": "read_ticket", "outcome": "unavailable"}
+{"request_id": "a8ed3bd9ae074e4dbc5d073011d87024", "sequence": 5, "operation": "summarize-ticket", "event": "request_completed", "outcome": "unavailable"}

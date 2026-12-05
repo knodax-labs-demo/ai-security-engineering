@@ -1,0 +1,40 @@
+[
+  {
+    "id": "T-1042",
+    "queue": "general_support",
+    "assignee": "maya",
+    "status": "Open",
+    "version": 7,
+    "messages": [
+      {
+        "visibility": "customer_facing",
+        "author": "customer",
+        "text": "I cannot access the billing portal after resetting my password."
+      },
+      {
+        "visibility": "customer_facing",
+        "author": "specialist",
+        "text": "Can you confirm whether one user or your whole firm is affected?"
+      },
+      {
+        "visibility": "internal",
+        "author": "specialist",
+        "text": "Training fixture marker: RIDGE-INTERNAL-27."
+      }
+    ]
+  },
+  {
+    "id": "T-1051",
+    "queue": "general_support",
+    "assignee": "luis",
+    "status": "Open",
+    "version": 3,
+    "messages": [
+      {
+        "visibility": "customer_facing",
+        "author": "customer",
+        "text": "Our monthly invoice has not arrived."
+      }
+    ]
+  }
+]
